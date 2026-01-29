@@ -1,0 +1,21 @@
+---
+title: "Understanding Static Site Generation"
+date: "2023-11-01"
+author: "John Doe"
+tags: ["SSG", "Next.js"]
+excerpt: "Learn how Static Site Generation improves performance and SEO."
+---
+
+## What is SSG?
+
+Static Site Generation means pages are **built at compile time**, not at runtime.
+
+### Benefits
+- Faster load times
+- Better SEO
+- Lower server costs
+
+```js
+export async function getStaticProps() {
+  return { props: {} };
+}

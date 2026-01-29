@@ -1,0 +1,23 @@
+---
+title: "Dockerizing a Next.js Application"
+date: "2023-11-15"
+author: "John Doe"
+tags: ["Docker", "DevOps"]
+excerpt: "Learn how to containerize a Next.js app using Docker."
+---
+
+## Why Docker?
+
+Docker ensures:
+- Same environment everywhere
+- Easy deployment
+- Reliable builds
+
+### Typical Flow
+1. Build image
+2. Run container
+3. Expose port
+
+```dockerfile
+FROM node:18-alpine
+WORKDIR /app
